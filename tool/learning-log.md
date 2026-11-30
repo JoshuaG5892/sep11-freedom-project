@@ -16,7 +16,10 @@
 * I used this.anims.create() inside create() to define the animation key.
 * How to use movement sprite.anims.play(key,true) inside updates() when arrow keys are pressed 
 
-
+### 11/28/26
+* I learned this.input.keyboard.createCursorKeys() to set up the arrows keys in create()
+* I used sprite.setVelocityX() and sprite.setVelpcityY() inside update() To make my character actually move across the screen when the key is pressed
+* Add platforms or objects for my character to collide with using this.physics.add.collider()
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
