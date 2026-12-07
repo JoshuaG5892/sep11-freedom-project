@@ -20,6 +20,11 @@
 * I learned this.input.keyboard.createCursorKeys() to set up the arrows keys in create()
 * I used sprite.setVelocityX() and sprite.setVelpcityY() inside update() To make my character actually move across the screen when the key is pressed
 * Add platforms or objects for my character to collide with using this.physics.add.collider()
+
+  ### 12/7/26
+  * Added gravity and bounce using sprite.setGravityY() and spirte.setBounce()
+  * Used this.physics.add.overlap() to collect items
+  * Created a score variable and used this.add.text() in create() to show players points
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
