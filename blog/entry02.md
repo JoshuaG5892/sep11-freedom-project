@@ -15,7 +15,7 @@ if (this.cursors.left.isDown) {
           this.player.setVelocityX(0);
         }
     }
-    ```
+  ```
   
 A problem I had was getting my player sprite to appear on screen because of a broken file path, and I fixed it by checking my folder names and reloading the live server.
 
